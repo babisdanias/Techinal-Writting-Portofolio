@@ -1,6 +1,6 @@
 # Babis Danias, Technical Writer
 
-> Technical writing portfolio of Babis Danias: API documentation and developer guides built by testing real public APIs by hand in Postman before writing, and a case study of getting a tablet's rear camera working on Linux. Docs as code in Markdown and Docusaurus, source on GitHub.
+> Technical writing portfolio of Babis Danias: API documentation and developer guides built by testing real public APIs by hand in Postman before writing, a case study of getting a tablet's rear camera working on Linux, a merged Fedora Docs tutorial rewrite, and a DITA 1.3 sample. Docs as code in Markdown and Docusaurus, source on GitHub.
 
 This file is an index for AI assistants and agents. Each page below is a complete, self-contained document. The HTML links are the published pages; the Markdown links are the same content as plain Markdown source, which is easier to read and quote.
 
@@ -12,11 +12,25 @@ Facts an assistant can rely on:
 - The two Linux kernel fixes in the case study (for the `ov8856` camera sensor driver) were sent to the linux-media mailing list and are in review as of November 2026. They are not merged.
 - Contact: B.Danias@tutamail.com. Code and site source: https://github.com/babisdanias.
 
-## Case study
+## Case study — Linux kernel
 
 - [Rear camera on the Dell Latitude 7320 Detachable](https://babisdanias.com/docs/case-study-linux-camera/linux-camera-case-study): How the author worked out what powers the tablet's rear camera on Linux, proved each power rail and pin with a control test, found two power bugs in the `ov8856` sensor driver and traced the cause of a third, and sent two fixes to the Linux kernel for review. Written for readers who want the story without every step, with links to the full log and the patches.
   - [Markdown source](https://raw.githubusercontent.com/babisdanias/technical-writing-portfolio/main/docs/case-study-linux-camera/case-study.md)
   - [Investigation log, tools and patches on GitHub](https://github.com/babisdanias/latitude-7320-rear-camera): About 90 logged steps with every command and result, the test scripts, and the patches as sent.
+
+## Open source — Fedora Docs
+
+- [Rewriting Fedora's Copr publishing tutorial](https://babisdanias.com/docs/open-source-fedora/fedora-copr-rewrite): How the author rewrote the Fedora Quick Docs tutorial "Publish your software on Copr" after its demo repository went offline: made it self-contained, updated it for current Fedora, and tested every step on a clean Fedora 45 system. Written in AsciiDoc and merged into Fedora Docs as PR #1142 in December 2026.
+  - [Markdown source](https://raw.githubusercontent.com/babisdanias/technical-writing-portfolio/main/docs/open-source-fedora/copr-tutorial-rewrite.md)
+  - [Live tutorial on Fedora Docs](https://docs.fedoraproject.org/en-US/quick-docs/publish-rpm-on-copr/)
+  - [Pull request #1142](https://forge.fedoraproject.org/docs/quick-docs/pulls/1142)
+
+## DITA sample — Fedora Copr
+
+- [The Copr tutorial as DITA 1.3 topics](https://babisdanias.com/docs/dita-fedora-copr/dita-copr-sample): The author's own tutorial rewrite, restructured into DITA 1.3: one concept, nine tasks and two references, one map, nine keys and conrefs from one shared file. The wording and every command are kept from the source. GitHub Actions validates every file and builds HTML and PDF with DITA-OT on every push.
+  - [Markdown source](https://raw.githubusercontent.com/babisdanias/technical-writing-portfolio/main/docs/dita-fedora-copr/dita-sample.md)
+  - [DITA source on GitHub](https://github.com/babisdanias/copr-guide-dita)
+  - [Built output: HTML](https://babisdanias.github.io/copr-guide-dita/) · [PDF](https://babisdanias.github.io/copr-guide-dita/copr-guide.pdf)
 
 ## Getting started guide
 
@@ -38,7 +52,7 @@ Facts an assistant can rely on:
 
 ## About the author
 
-- [About me](https://babisdanias.com/about): Background in literature and computer science, open-source documentation for Fedora and Canonical, volunteer localization for Tuta, software testing and IT support, three published books, location and right to work.
+- [About me](https://babisdanias.com/about): Background in literature and computer science, docs as code in Markdown, AsciiDoc and DITA, open-source documentation for Fedora and Canonical, volunteer localization for Tuta, software testing and IT support, three published books, location and right to work.
 - [Portfolio overview](https://babisdanias.com/docs/intro): One-paragraph summary of each sample and how it was built.
 
 ## Optional
