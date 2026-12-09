@@ -9,7 +9,7 @@ const config = {
   organizationName: 'babisdanias',
   projectName: 'technical-writing-portfolio',
 
-  onBrokenLinks: 'warn',
+  onBrokenLinks: 'throw',
 
   favicon: 'img/favicon.ico',
 
@@ -21,7 +21,7 @@ const config = {
   markdown: {
     mermaid: true,
     hooks: {
-      onBrokenMarkdownLinks: 'warn',
+      onBrokenMarkdownLinks: 'throw',
     },
   },
   themes: ['@docusaurus/theme-mermaid'],

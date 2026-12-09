@@ -3,8 +3,18 @@ const sidebars = {
     'intro',
     {
       type: 'category',
-      label: 'Case study',
+      label: 'Case study — Linux kernel',
       items: ['case-study-linux-camera/linux-camera-case-study'],
+    },
+    {
+      type: 'category',
+      label: 'Open source — Fedora Docs',
+      items: ['open-source-fedora/fedora-copr-rewrite'],
+    },
+    {
+      type: 'category',
+      label: 'DITA sample — Fedora Copr',
+      items: ['dita-fedora-copr/dita-copr-sample'],
     },
     {
       type: 'category',

@@ -6,6 +6,30 @@ Every sample here was built by testing a real, public API by hand in Postman, th
 
 ## Samples
 
+### Case study — Linux kernel
+
+**[Rear camera on the Dell Latitude 7320 Detachable](https://babisdanias.com/docs/case-study-linux-camera/linux-camera-case-study)**
+
+I found what powers the tablet's rear camera on Linux, proved each value with a control test, and sent two driver fixes to the kernel maintainers. The full investigation log and the patches are linked.
+
+*Demonstrates: turning a long technical investigation into a clear story, with every claim backed by a test.*
+
+### Open source — Fedora Docs
+
+**[Rewriting Fedora's Copr publishing tutorial](https://babisdanias.com/docs/open-source-fedora/fedora-copr-rewrite)**
+
+A Fedora Quick Docs tutorial broke when its demo repository went offline. I rewrote it in AsciiDoc to stand on its own, tested every step on a clean Fedora 45 system, and Fedora merged it as PR #1142.
+
+*Demonstrates: fixing a real, published tutorial in an open-source project, from testing to merge.*
+
+### DITA sample — Fedora Copr
+
+**[The Copr tutorial as DITA 1.3 topics](https://babisdanias.com/docs/dita-fedora-copr/dita-copr-sample)**
+
+My own tutorial, restructured into concept, task, and reference topics with a map, keys, and conrefs. Source and automatic build in [copr-guide-dita](https://github.com/babisdanias/copr-guide-dita).
+
+*Demonstrates: structured authoring and real reuse in DITA 1.3, validated and built on every push.*
+
 ### Getting started guide
 
 **[Getting started with the Open Library API](https://babisdanias.com/docs/getting-started-open-library/open-library-guide)**
@@ -62,4 +86,4 @@ npm run build    # static build into ./build
 
 I spent years translating poetry and editing philosophy, work where one wrong word changes the meaning of the whole. I document APIs the same way: exact meaning, no guessing, nothing wasted.
 
-More at [babisdanias.com/about](https://babisdanias.com/about). Reach me at [BabisDanias@tutamail.com](mailto:BabisDanias@tutamail.com).
+More at [babisdanias.com/about](https://babisdanias.com/about). Reach me at [B.Danias@tutamail.com](mailto:B.Danias@tutamail.com).

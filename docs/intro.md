@@ -3,13 +3,15 @@
 Every sample here was built hands-on, on a real system. I tested the
 Open Library and Europeana APIs live in Postman and documented edge
 cases their official docs don't cover. The case study shows how I got
-my tablet's rear camera working on Linux.
+my tablet's rear camera working on Linux. My Fedora tutorial rewrite is
+live on Fedora Docs, and the DITA sample shows the same tutorial as
+structured topics.
 
 ---
 
 ## Samples
 
-### Case study
+### Case study — Linux kernel
 
 [Rear camera on the Dell Latitude 7320 Detachable](./case-study-linux-camera/linux-camera-case-study)
 
@@ -17,6 +19,26 @@ I found what powers the camera, proved each value with a control test,
 and sent two driver fixes to the kernel maintainers.
 The full investigation log and the patches are linked.
 
+
+---
+
+### Open source — Fedora Docs
+
+[Rewriting Fedora's Copr publishing tutorial](./open-source-fedora/fedora-copr-rewrite)
+
+A Fedora Quick Docs tutorial broke when its demo repository went offline.
+I rewrote it to stand on its own, tested every step on a clean Fedora 45 system,
+and Fedora merged it.
+
+---
+
+### DITA sample — Fedora Copr
+
+[The Copr tutorial as DITA 1.3 topics](./dita-fedora-copr/dita-copr-sample)
+
+My own tutorial, restructured into concept, task, and reference topics
+with a map, keys, and conrefs. Every change is validated and built to HTML
+and PDF automatically.
 
 ---
 
